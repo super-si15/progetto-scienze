@@ -1,0 +1,7 @@
+{
+  "name": "Mappa Corso di Francia",
+  "description": "Una mappa 3D della zona di Corso di Francia a Roma con punti di interesse personali.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
